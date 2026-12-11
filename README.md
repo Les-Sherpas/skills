@@ -41,11 +41,8 @@ skill's `compatibility` field says what it needs. Placeholders in angle brackets
 | `typescript-practices` | engineering | Applies TypeScript and Node.js rules and toolchain gates (tsc, typescript-eslint, Prettier or Biome, tests with LCOV coverage, package audit, knip) when writing |
 | `ui-ux-playbook` | engineering | Exhaustive UI/UX audit-and-fix checklist distilled from "The UI/UX Playbook" (uxpeak): visual hierarchy, proximity, clarity, alignment, contrast, simplicity, wh |
 | `write-plan` | engineering | Turns an approved spec or set of requirements into an ordered, bite-sized implementation plan a fresh implementer can execute without prior context to the codeb |
-| `ce2` | family | Aide pour les devoirs et l'entraînement d'un élève de CE2 (8-9 ans), en maths et en français, selon les programmes officiels en vigueur depuis la rentrée 2025 : |
 | `write-children-story` | family | Writes a short children's story with real emotional depth, planned in stages: topic to emotional heart, characters, story structure, sub-plots and texture, scen |
 | `generate-payment-qr-code` | finance | Génère un QR code de paiement SEPA (EPC069-12) scannable par les apps bancaires FR/EU pour pré-remplir un virement (bénéficiaire, IBAN, montant, libellé). |
-| `minecraft` | games | Aide pour Minecraft sans mod : blocs, objets, monstres, redstone, fermes, commandes, différences entre l'ordinateur et la tablette ou la console, versions du je |
-| `minecraft-create` | games | Aide pour le mod Create de Minecraft : comment marche une machine (presse mécanique, malaxeur, roues de concassage, ventilateur, tapis roulant, trains, engrenag |
 | `call-cbt-agent` | health | Hands any question about CBT / TCC (thérapie cognitivo-comportementale) to the dedicated `cbt-expert` sub-agent and relays its cited answer. |
 | `cbt` | health | Sourced, adversarially verified research corpus on TCC (thérapie cognitivo-comportementale / cognitive behavioural therapy), compiled 2026-07-28 from ~210 cited |
 | `move-google-workspace-files` | helpers | Moves real file bytes in and out of the self-hosted Google Workspace MCP servers (Gmail, Drive, Chat), which do all their file I/O on the server rather than on  |
@@ -64,7 +61,6 @@ skill's `compatibility` field says what it needs. Placeholders in angle brackets
 | `consult-user-feedback` | research | Appuie une décision produit, un texte destiné aux familles, aux élèves ou aux profs, une priorisation ou une roadmap sur les retours utilisateurs réels de Les S |
 | `fact-check-document` | research | Extracts every factual claim from user-provided source material (documents, transcripts, emails, articles, notes) and verifies each against a tiered evidence hi |
 | `build-mobileconfig` | toolbox | Builds, reviews and fixes macOS configuration profiles (.mobileconfig) against Apple's own device-management schema, with stable payload UUIDs, correct scope, s |
-| `code-promo-bo` | toolbox | Aide un admin non technique à créer un code promo interne dans l'écran « Codes promo » du back-office Les Sherpas : il décrit l'offre en français, le skill pose |
 | `free-disk-space` | toolbox | Reclaims as much disk space as possible on a machine, aggressively but safely. |
 | `herdr-dashboard` | toolbox | Installe, configure et dépanne le tableau de bord herdr des builders Les Sherpas : trois panes à droite de la session de l'agent, « avancement des chantiers » ( |
 | `install-mimic-remotely` | toolbox | Installs and configures Mimic (Les-Sherpas' Menu Bar Claude gateway) on another person's Mac over SSH, including Macs reachable only through a Tailscale SOCKS p |
