@@ -1,0 +1,32 @@
+# Épopée d'une nouveauté : ses sous-issues sur deux niveaux, et les PR qui ferment chacune, tous dépôts confondus.
+# L'URL doit être celle de l'issue épopée : pour toute autre URL, le décompte est refusé plutôt que sous-compté.
+# Usage : gh api graphql -f url=<URL de l'issue épopée> -F query=@epopee.graphql > <travail>/grosses-features/<slug>-epopee.json
+# Les limites (50 sous-issues, 20 PR par issue) tiennent sous le plafond de nœuds de GitHub ; au-delà, `hasNextPage` fait refuser le décompte,
+# et `subIssues { totalCount }` au niveau le plus profond fait de même pour une sous-issue d'un troisième niveau, qui n'est pas lue.
+# Sans `includeClosedPrs`, `closedByPullRequestsReferences` renvoie les PR ouvertes et fusionnées, et elles seules : vérifié sur l'épopée
+# <api-repo>#4409, qui rend ses 6 PR fusionnées, et sur <api-repo>#5062, dont la PR fermée sans fusion n'apparaît qu'avec le flag.
+# Le flag n'ajouterait donc que des PR que `grosse-feature.mjs` écarte ensuite, au prix de la fenêtre `first:`.
+query ($url: URI!) {
+  resource(url: $url) {
+    ... on Issue {
+      url
+      title
+      closedByPullRequestsReferences(first: 20) { nodes { url state } pageInfo { hasNextPage } }
+      subIssues(first: 50) {
+        nodes {
+          url
+          closedByPullRequestsReferences(first: 20) { nodes { url state } pageInfo { hasNextPage } }
+          subIssues(first: 50) {
+            nodes {
+              url
+              closedByPullRequestsReferences(first: 20) { nodes { url state } pageInfo { hasNextPage } }
+              subIssues(first: 1) { totalCount }
+            }
+            pageInfo { hasNextPage }
+          }
+        }
+        pageInfo { hasNextPage }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+# Model and reasoning effort per tier, read by scripts/models.py.
+# A config.local.yaml next to this file replaces it whole; it must define every tier.
+tiers:
+  strongest:
+    model: openrouter/deepseek/deepseek-v4.1-flash-1017
+    effort: max
+  strong:
+    model: openrouter/deepseek/deepseek-v4.1-flash-1017
+    effort: max
+  fast:
+    model: openrouter/deepseek/deepseek-v4.1-flash-1017
+    effort: max
+  cheapest:
+    model: openrouter/deepseek/deepseek-v4.1-flash-1017
+    effort: max

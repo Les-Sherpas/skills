@@ -1,0 +1,19 @@
+{
+  "name": "les-sherpas-skills",
+  "description": "Pipelines, engineering, communication, research, toolbox, helper and personal skills of Les Sherpas",
+  "version": "1.0.0",
+  "skills": [
+    "./skills/communication",
+    "./skills/engineering",
+    "./skills/family",
+    "./skills/finance",
+    "./skills/games",
+    "./skills/health",
+    "./skills/helpers",
+    "./skills/legal",
+    "./skills/meta",
+    "./skills/pipelines",
+    "./skills/research",
+    "./skills/toolbox"
+  ]
+}

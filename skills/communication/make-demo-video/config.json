@@ -1,0 +1,13 @@
+{
+  "voicestudio": {
+    "url": "http://127.0.0.1:3900",
+    "profiles_route": "GET /profiles",
+    "generate_route": "POST /generate",
+    "language": "French",
+    "seed": 42,
+    "profile_name": "Presenter",
+    "speed": 1.2
+  },
+  "whisper_model": "small",
+  "video": { "width": 1920, "height": 1080, "fps": 30, "jpeg_quality": 92, "voice_offset": 0.3, "tail": 1.0, "parallel": 3, "min_free_memory": 25 }
+}

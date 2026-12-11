@@ -1,0 +1,78 @@
+[
+  {
+    "id": "famille.prix_budget",
+    "definition": "La famille juge le tarif horaire, les frais d'adhésion/de dossier ou le coût d'un stage trop élevé ou mal compris et le compare à ses habitudes ou à la concurrence."
+  },
+  {
+    "id": "famille.engagement_reconduction",
+    "definition": "La famille ne comprend pas ou subit la durée d'engagement, la reconduction tacite ou les frais de sortie, et voulait arrêter plus tôt."
+  },
+  {
+    "id": "famille.prelevement_conteste",
+    "definition": "La famille conteste un prélèvement inattendu ou jugé indu (après arrêt des cours, pendant les vacances, montant inhabituel) et demande à être remboursée."
+  },
+  {
+    "id": "famille.remboursement_heures",
+    "definition": "La famille veut récupérer, transférer ou comprendre le sort des heures non consommées (avoir, cagnotte, délais de remboursement, crédit exprimé en euros)."
+  },
+  {
+    "id": "famille.pause_vacances",
+    "definition": "La famille demande de suspendre ou reporter prélèvements et cours (été, déménagement, fin de besoin) via le mode vacances ou une mise en pause."
+  },
+  {
+    "id": "famille.prof_indisponible_remplacement",
+    "definition": "Le professeur est absent, injoignable, n'a plus de créneaux ou arrête, et la famille demande un remplaçant ou un changement de professeur."
+  },
+  {
+    "id": "famille.qualite_prof",
+    "definition": "La famille se plaint du professeur : retards, annulations tardives, manque de réactivité, pédagogie inadaptée, comportement, profil jugé trop jeune ou peu expérimenté."
+  },
+  {
+    "id": "famille.format_presentiel_ligne",
+    "definition": "La famille préfère les cours à domicile ou en présentiel et exprime des réticences ou des doutes sur les cours en visio (concentration, rareté locale)."
+  },
+  {
+    "id": "famille.besoin_specifique_eleve",
+    "definition": "La famille exprime un besoin pédagogique particulier (TDAH, troubles dys, remotivation, méthodologie, haut niveau) et cherche un profil spécialisé ou ayant de l'autorité."
+  },
+  {
+    "id": "famille.credit_impot_urssaf",
+    "definition": "La famille s'interroge sur le crédit d'impôt, l'avance immédiate URSSAF, le tarif net réellement payé ou son blocage (compte non activé, facturation au tarif plein)."
+  },
+  {
+    "id": "famille.plateforme_difficultes",
+    "definition": "La famille rencontre des difficultés pratiques sur le site ou l'appli : création de compte, connexion, paiement par carte, réception d'e-mails, réservation d'un cours, ergonomie."
+  },
+  {
+    "id": "famille.service_client_confiance",
+    "definition": "La famille exprime méfiance ou mécontentement envers le service : informations contradictoires, demandes non suivies, difficulté à joindre l'équipe, sentiment d'opacité ou d'arnaque, mauvaises expériences passées avec des concurrents."
+  },
+  {
+    "id": "famille.satisfaction_cours_essai",
+    "definition": "La famille exprime sa satisfaction : cours d'essai concluant, professeur apprécié, volonté de poursuivre ou renouveler, accueil de l'agent."
+  },
+  {
+    "id": "prof.remuneration_commission_urssaf",
+    "definition": "Le professeur interroge ou conteste sa rémunération, la commission, les virements, les déclarations URSSAF/statut micro-entrepreneur ou l'agrément Nova."
+  },
+  {
+    "id": "prof.profil_inscription_technique",
+    "definition": "Le professeur est bloqué dans l'inscription ou la validation de son profil (justificatifs, SIRET, photo, annonce, accès aux formations) ou rencontre un bug de la plateforme."
+  },
+  {
+    "id": "prof.eleves_visibilite_tarif",
+    "definition": "Le professeur attend des élèves, de la visibilité, une marge sur son tarif ou une reprise à la rentrée, et donne son bilan de l'année sur la plateforme."
+  },
+  {
+    "id": "prof.conflit_famille_gestion_cours",
+    "definition": "Le professeur signale un conflit ou une difficulté avec une famille ou la gestion des cours (annulations, absences, arrêt maladie, format promis, règles de contact)."
+  },
+  {
+    "id": "commun.autre",
+    "definition": "Retour qui ne rentre dans aucune autre catégorie."
+  },
+  {
+    "id": "commun.aucun_retour",
+    "definition": "Appel purement logistique ou commercial sans plainte, besoin ou retour exploitable (qualification, envoi de profils, aide à la réservation, suivi)."
+  }
+]

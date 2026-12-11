@@ -1,0 +1,40 @@
+{
+  "name": "les-sherpas-skills",
+  "owner": {
+    "name": "Les Sherpas"
+  },
+  "metadata": {
+    "description": "Agent skills of Les Sherpas"
+  },
+  "plugins": [
+    {
+      "name": "les-sherpas-skills",
+      "description": "Pipelines, engineering, communication, research, toolbox, helper and personal skills of Les Sherpas",
+      "source": "./",
+      "skills": [
+        "./skills/communication",
+        "./skills/engineering",
+        "./skills/family",
+        "./skills/finance",
+        "./skills/games",
+        "./skills/health",
+        "./skills/helpers",
+        "./skills/legal",
+        "./skills/meta",
+        "./skills/pipelines",
+        "./skills/research",
+        "./skills/toolbox"
+      ]
+    },
+    {
+      "name": "impeccable",
+      "description": "Designs, critiques, polishes and hardens frontend interfaces; linked from its upstream repository, not vendored",
+      "homepage": "https://github.com/pbakaus/impeccable",
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable",
+        "sha": "bc91dceb9443dfa14e8c2f4b1e50cfeb30a8d382"
+      }
+    }
+  ]
+}

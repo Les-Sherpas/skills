@@ -1,0 +1,40 @@
+form_id	public	sujet
+form-01	eleves	Retours sur les résumés de cours IA (in-app) (répondants surtout profs)
+form-02	eleves	Retours sur les quiz IA (in-app) (répondants surtout profs)
+form-03	eleves	Retours sur une question de quiz (in-app) (répondants surtout profs)
+form-04	eleves	Feedback des élèves sur les résumés IA
+form-05	eleves	QCM côté étudiant
+form-06	eleves	Calendrier (répondants surtout profs)
+form-07	eleves	Thématiques Progression (élèves)
+form-08	eleves	Thématiques Progression (élèves)
+form-09	eleves	Grande enquête « Les Révisions en 2026 »
+form-10	eleves	Lecture, concentration, fatigue (enquête élèves)
+form-11	profs	Retours sur le dictaphone
+form-12	profs	Feedback des profs sur les résumés IA
+form-13	profs	Zone de chalandise des profs
+form-14	profs	Quiz côté professeurs
+form-15	profs	Valeur ajoutée perçue et priorisation (profs)
+form-16	profs	Thématiques Progression (profs)
+form-17	profs	Programme ambassadeur
+form-18	profs	Satisfaction webinar profs 1
+form-19	profs	Satisfaction webinar profs 2
+form-20	profs	Accompagnement des profs (2023)
+form-21	profs	Satisfaction profs 03/2023
+form-22	familles	Enquête satisfaction février 2026
+form-23	familles	Enquête satisfaction février 2025
+form-24	familles	Questionnaire de bienvenue nouveau client
+form-25	familles	Questionnaire de désabonnement
+form-26	familles	Churn (relance CS)
+form-27	familles	Churn (automatique)
+form-28	familles	Suivi parents
+form-29	familles	Valeur ajoutée perçue et priorisation (parents)
+form-30	familles	Lecture, concentration, fatigue (enquête parents)
+form-31	eleves	Accompagnement des élèves (2023)
+form-32	eleves	Satisfaction élèves 03/2023
+form-33	profs	Satisfaction globale 2022 (répondants profs)
+form-34	app	Avis sur l'application mobile
+form-35	app	Avis sur l'application Sherpy
+form-36	app	Avis appareil / application
+form-37	app	Avis application
+form-38	app	App mobile : satisfaction à S+3
+form-39	app	App mobile : fin de bêta
